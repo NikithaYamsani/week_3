@@ -1,4 +1,7 @@
-# Week 3: AI & ML Fertilizer Prediction Project
+# Week 3: AI & ML Organic Waste to Fertilizer
+
+This project is part of the AICTE EduNet Upskilling Program (AI/ML) under the theme Sustainable Agriculture.
+It focuses on predicting fertilizer yield from organic waste using machine learning.
 
 ## Project Description
 This project predicts **fertilizer requirements** based on different types of **organic waste data**. It uses machine learning models to analyze features like **moisture content, pH, temperature, C/N ratio, and composting time** to estimate the optimal fertilizer yield. The project demonstrates data preprocessing, model training, and predictive modeling in Python.
